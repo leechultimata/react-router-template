@@ -7,7 +7,7 @@ export default function Layout(){
             <header>
                 <TopMenu/>
             </header>
-            <main className="mx-[20px] max-w-[1000px]">
+            <main className="mx-[20px] mb-[100px] max-w-[1000px]">
                 <Outlet/>
             </main>
             
