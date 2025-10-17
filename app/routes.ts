@@ -1,3 +1,10 @@
-import { type RouteConfig, index } from "@react-router/dev/routes";
+import { type RouteConfig, index, layout, route } from "@react-router/dev/routes";
 
-export default [index("routes/home.tsx")] satisfies RouteConfig;
+export default [
+    layout("routes/layout.jsx", [
+        index("routes/home.jsx"),
+        route("/somepage", "routes/somepage.jsx"),
+        route("/elsepage", "routes/elsepage.jsx"),
+    ])
+   
+] satisfies RouteConfig;
